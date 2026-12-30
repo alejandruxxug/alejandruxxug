@@ -26,86 +26,39 @@ puts("always slay 💅")
 
 ## 🕹️ Select a project
 
-<details open>
-<summary><b>🦎 lizard-script</b>: a programming language so easy that even a lizard can understand it</summary>
+<p align="center">
+  <a href="https://github.com/alejandruxxug/danmin-jikken"><img src="cards/danmin-jikken.svg" width="100%" alt="Danmin Jikken: a dark pixel-art game set in a sleep hospital"></a>
+  <a href="https://github.com/alejandruxxug/lizard-script"><img src="cards/lizard-script.svg" width="49%" alt="lizard-script: a programming language so easy that even a lizard can understand it"></a>
+  <a href="https://github.com/alejandruxxug/linkz"><img src="cards/linkz.svg" width="49%" alt="Linkz: a vector art app where the drawing is code"></a>
+  <a href="https://github.com/alejandruxxug/LangsAndCompilers-Super_Dwarf_Mario_Kart_Deluxe-Camel_Edition"><img src="cards/super-dwarf-kart.svg" width="49%" alt="Super Dwarf Mario Kart Deluxe, Camel Edition: a music player that turns songs into race tracks"></a>
+  <a href="https://alejandruxxug.github.io/Catsync/"><img src="cards/catsync.svg" width="49%" alt="CatSync: give it a sprite sheet and a voice, and the cat talks"></a>
+</p>
 
-<br>
+<p align="center"><sub>
+lizard-script and Super Dwarf Mario Kart are team projects with <a href="https://github.com/SamuelBhoop">@SamuelBhoop</a> and <a href="https://github.com/mariajsosafdez">@mariajsosafdez</a>.<br>
+Danmin Jikken has heavy themes: please read its content warning first. CatSync opens right in your browser.
+</sub></p>
 
-It started as a Compilers course project with [@SamuelBhoop](https://github.com/SamuelBhoop) and
-[@mariajsosafdez](https://github.com/mariajsosafdez), and it kept growing: a bytecode VM, a big standard
-library, and a guide in English and Spanish. It beats Python in most of our benchmarks. Lua is still the final boss.
+---
 
-`Go` · `Bytecode VM` · `Compilers`
+## 🗝️ Side quests
 
-**[▶ Play](https://github.com/alejandruxxug/lizard-script)**
+<p align="center">
+  <a href="https://github.com/alejandruxxug/ransom-notes"><img src="cards/ransom-notes.svg" width="49%" alt="Ransom Notes: cut-out magazine letters for your photos and videos"></a>
+  <a href="https://github.com/alejandruxxug/get-me-out-of-here"><img src="cards/get-me-out-of-here.svg" width="49%" alt="Get Me Out of Here: skills and a pixel map for students applying abroad"></a>
+  <a href="https://github.com/alejandruxxug/crafting-code"><img src="cards/crafting-code.svg" width="49%" alt="Crafting Code: a compilers talk recorded inside a block game"></a>
+  <a href="https://github.com/alejandruxxug/WebDev-SalaFinder"><img src="cards/salafinder.svg" width="49%" alt="SalaFinder: book rooms at my university"></a>
+</p>
 
-</details>
-
-<details>
-<summary><b>🎨 Linkz</b>: a vector art app where the drawing is code</summary>
-
-<br>
-
-Every shape is a line of code, and every line of code is a shape you can grab. The whole app is written in
-lizard-script, so it puts the language to the test too.
-
-`lizard-script` · `Vector graphics`
-
-**[▶ Play](https://github.com/alejandruxxug/linkz)**
-
-</details>
-
-<details>
-<summary><b>🏥 断眠実験 Danmin Jikken</b>: a dark pixel-art game set in a sleep hospital</summary>
-
-<br>
-
-By day you run the admissions desk. By night it turns into a horror visual novel. It was an object-oriented
-programming assignment. I may have gone a little far. (Heavy themes: please read the content warning first.)
-
-`Go` · `Pixel art` · `Goroutines`
-
-**[▶ Play](https://github.com/alejandruxxug/danmin-jikken)**
-
-</details>
-
-<details>
-<summary><b>🐱 CatSync</b>: give it a sprite sheet and a voice, and the cat talks</summary>
-
-<br>
-
-Lip sync in a single HTML file: no dependencies, no server, works offline. It can also listen to your mic live.
-
-`JavaScript` · `Web Audio`
-
-**[▶ Try it in your browser](https://alejandruxxug.github.io/Catsync/)** · **[Code](https://github.com/alejandruxxug/Catsync)**
-
-</details>
-
-<details>
-<summary><b>🏎️ Super Dwarf Mario Kart Deluxe: Camel Edition</b>: a music player that turns songs into race tracks</summary>
-
-<br>
-
-Beat detection, an 8-bit look, and three data structures written by hand underneath. Made with
-[@mariajsosafdez](https://github.com/mariajsosafdez) and [@SamuelBhoop](https://github.com/SamuelBhoop).
-
-`Java` · `JavaFX` · `Data structures`
-
-**[▶ Play](https://github.com/alejandruxxug/LangsAndCompilers-Super_Dwarf_Mario_Kart_Deluxe-Camel_Edition)**
-
-</details>
+<p align="center"><sub>SalaFinder is a team project with <a href="https://github.com/SebastianHU18">@SebastianHU18</a>.</sub></p>
 
 ---
 
 ## 🎒 Inventory
 
-| Slot | Items |
-|---|---|
-| **Languages** | Go · Python · Java · C# · TypeScript · JavaScript · Luau |
-| **Web** | React · .NET · Firebase · SQL Server |
-| **Games** | Roblox Studio · Aseprite · Blender |
-| **Party member** | Claude Code. I also publish [skills for Roblox Studio](https://github.com/alejandruxxug/SKILLS4BLOXSTUDIO) and [web development](https://github.com/alejandruxxug/ClaudeWD40) |
+<p align="center"><img src="cards/inventory.svg" width="100%" alt="Go, Python, Java, C#, TypeScript, JavaScript, Luau, React, .NET, Firebase, SQL Server, Roblox Studio, Aseprite, Blender"></p>
+
+<p align="center"><sub>Skill packs: <a href="https://github.com/alejandruxxug/SKILLS4BLOXSTUDIO">SKILLS4BLOXSTUDIO</a> · <a href="https://github.com/alejandruxxug/ClaudeWD40">ClaudeWD40</a>. Party member: Claude Code.</sub></p>
 
 ## 🗺️ Current quests
 
